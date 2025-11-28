@@ -1,0 +1,13 @@
+[project]
+name = "Nebula Ai"
+version = "0.1.0"
+dependencies = ["flet", "langchain", "langchain-community"]
+
+[tool.flet]
+org = "Launch Narrative Software"
+product = "Nebula Ai"
+company = "Launch Narrative Software"
+copyright = "© 2025 Launch Narrative Software"
+
+[tool.flet.app]
+path = "src"
